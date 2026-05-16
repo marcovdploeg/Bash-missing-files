@@ -7,6 +7,9 @@ A second script then locates which files are missing, and "reruns simulations" t
 files are created properly now.
 
 The scripts can be run using e.g.
+
 	bash run_sim.sh 100 10
+
 	bash check_and_run_missing.sh 100
+
 where 100 files are created in the output_files directory, and which will fail about 10% of the time.
